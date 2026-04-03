@@ -1,0 +1,19 @@
+{
+  "userId": {
+    "thirdPartyPath": "user.id",
+    "description": "User identifier - mapped from the 'id' field in the third-party 'user' object"
+  },
+  "orderId": {
+    "thirdPartyPath": "order.reference",
+    "description": "Order reference - mapped from the 'reference' field in the third-party 'order' object"
+  },
+  "totalAmount": {
+    "thirdPartyPath": "pricing.total",
+    "description": "Total amount - mapped from the 'total' field in the third-party 'pricing' object"
+  },
+  "customerEmail": {
+    "thirdPartyPath": "user.contact.email",
+    "description": "Customer email - mapped from the 'email' field inside 'contact' inside the third-party 'user' object"
+  }
+}
+
